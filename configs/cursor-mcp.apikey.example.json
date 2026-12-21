@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "avium": {
+      "url": "https://avium.solutions/mcp",
+      "headers": {
+        "Authorization": "Bearer bmgm_YOUR_KEY_HERE"
+      }
+    }
+  }
+}

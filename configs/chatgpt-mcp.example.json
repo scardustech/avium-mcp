@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "avium": {
+      "url": "https://avium.solutions/mcp",
+      "auth": "oauth"
+    }
+  }
+}
